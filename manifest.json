@@ -1,0 +1,10 @@
+{
+  "id": "handwritten-notes",
+  "name": "Handwritten Notes",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Write notes by hand with a stylus on paper-style pages with templates (lined, grid, dot-grid, blank).",
+  "author": "Seb",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
